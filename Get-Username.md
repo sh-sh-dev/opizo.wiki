@@ -1,0 +1,1 @@
+for get currently username call **getUsername** function `echo $Opizo->getUsername();`
