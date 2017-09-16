@@ -1,0 +1,1 @@
+if has problem with cURL , call **set_fix_cURL** function `$Opizo->set_fix_cURL(true)`
