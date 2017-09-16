@@ -1,1 +1,1 @@
-Thanks for Using ...! 😃 
+This Project Under MIT License..!
