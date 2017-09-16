@@ -1,0 +1,1 @@
+for set username call **setUsername** function `$Opizo->setUsername("USERNAME")` or set username in Call Class `($Opizo = new Opizo("USERNAME"))`
