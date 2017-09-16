@@ -1,0 +1,1 @@
+for get currently cURL fix mode call **get_fix_cURL** `if ($Opizo->get_fix_cURL()) {echo 'fix mode enabled !'}`
